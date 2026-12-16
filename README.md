@@ -20,7 +20,7 @@ sitemap.xml           Page list for search engines
 site.webmanifest      Installable app metadata
 assets/               site.css, site.js, icons, fonts, og-image.jpg
 tools/                build-og-image.py, prepare-screenshots.py (store assets)
-skill/                Agent skills (unslop, by Damir Sokolovsky, CC BY 4.0); not published
+skill/                Agent skills (unslop and MotionSites Web Builder); not published
 docs/                 website-audit.md (research + backlog), PHASES.md (execution plan),
                         website-review.md (post-mortem of a broken-looking deploy)
 about/  pricing/  products/  blog/  legal pages (privacy, terms, refund)
