@@ -168,6 +168,8 @@ details summary:focus-visible { outline: 3px solid rgba(255, 138, 31, 0.4); outl
 .hero { position: relative; overflow: hidden; padding: clamp(3.5rem, 6vw, 5.5rem) 0 clamp(2.5rem, 4.5vw, 4.25rem); }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(400px, 1.06fr); align-items: center; gap: clamp(2.25rem, 5vw, 5rem); }
 .hero-copy { padding: 1rem 0; }
+.hero-eyebrow { display: flex; align-items: center; gap: 0.55rem; margin: 0 0 1rem; color: var(--accent-soft); font-family: var(--mono); font-size: 0.75rem; font-weight: 600; letter-spacing: 0.01em; }
+.hero-eyebrow::before { width: 0.5rem; height: 0.5rem; border: 1px solid var(--accent); background: var(--accent-tint); content: ""; }
 .hero h1 { max-width: 680px; font-size: clamp(2.5rem, 5vw, 4.3rem); }
 .hero h1 em { color: var(--accent); font-style: normal; }
 .hero .lead { max-width: 600px; margin: 1.5rem 0 2rem; color: #d6af83; font-size: clamp(1.04rem, 1.35vw, 1.2rem); line-height: 1.65; }
@@ -204,13 +206,14 @@ details summary:focus-visible { outline: 3px solid rgba(255, 138, 31, 0.4); outl
 .section-heading.centered { margin-inline: auto; text-align: center; }
 .section-heading.centered > p { margin-inline: auto; }
 .how-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; margin: 2.75rem 0 0; padding: 0; list-style: none; }
-.how-card { display: flex; flex-direction: column; overflow: hidden; border: 1px solid #3b2310; border-radius: var(--radius-lg); background: var(--surface); }
-.how-art { padding: 0.5rem 0.25rem; background: var(--accent-tint); }
+.how-card { position: relative; display: flex; flex-direction: column; overflow: visible; border: 1px solid #3b2310; border-radius: var(--radius-lg); background: var(--surface); }
+.how-card:not(:last-child)::after { position: absolute; z-index: 1; top: 50%; right: -0.9rem; width: 0.5rem; height: 0.5rem; transform: translateY(-50%) rotate(45deg); border-top: 1px solid var(--accent); border-right: 1px solid var(--accent); content: ""; }
+.how-art { overflow: hidden; border-radius: var(--radius-lg) var(--radius-lg) 0 0; padding: 0.5rem 0.25rem; background: var(--accent-tint); }
 .how-card:nth-child(2) .how-art { background: var(--bg-alt); }
 .how-card:nth-child(3) .how-art { background: var(--amber-tint); }
 .how-body { padding: 1.25rem 1.5rem 1.5rem; }
-.how-body .step-number { font-size: 1.5rem; }
-.how-card:nth-child(3) .step-number { color: var(--amber); }
+.how-body .step-number { display: inline-grid; width: 2rem; height: 2rem; place-items: center; border: 1px solid #70451f; border-radius: 2px; background: #211508; color: var(--accent-soft); font-family: var(--mono); font-size: 0.875rem; font-weight: 600; }
+.how-card:nth-child(3) .step-number { border-color: #70521c; color: var(--amber); }
 .how-body h3 { margin: 0.5rem 0 0.5rem; font-family: var(--display); font-size: 1.5rem; font-weight: 500; letter-spacing: 0; line-height: 1.1; }
 .how-body p { margin: 0; color: var(--muted); font-size: 0.9375rem; }
 
@@ -420,6 +423,7 @@ details summary:focus-visible { outline: 3px solid rgba(255, 138, 31, 0.4); outl
   .feature-grid { grid-template-columns: repeat(2, 1fr); }
   .use-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .how-grid { grid-template-columns: minmax(0, 1fr); max-width: 560px; margin-inline: auto; }
+  .how-card:not(:last-child)::after { display: none; }
   .pillar-grid { grid-template-columns: repeat(2, 1fr); }
   .footer-grid { grid-template-columns: 1.3fr repeat(3, 0.8fr); }
 }
