@@ -15,3 +15,13 @@ which audits AI-looking UI and fixes it pass by pass.
 Start with `unslop/SKILL.md`. To use it in Claude Code, copy `unslop/` into `.claude/skills/`
 (or install the plugin from the source repository); for Codex, copy it into `.agents/skills/`.
 The snapshot and story-video scripts need Playwright, and the video also needs ffmpeg.
+
+## MotionSites Web Builder
+
+`motionsites-web-builder/` adds the MotionSites Web Builder skill for creating cinematic landing pages, choosing visual references, and reviewing screenshot output.
+
+- Source: https://github.com/Motionsites-AI/claude-skill
+- Snapshot: commit `a57e6d2` (23 November 2026)
+- Licence and distribution notes: see `motionsites-web-builder/README.md` and `motionsites-web-builder/LICENSE`. The upstream example prompts and media are intentionally not redistributed here.
+
+Start with `motionsites-web-builder/SKILL.md`. For Claude Code, copy the folder into `~/.claude/skills/`; for Codex, copy it into `.agents/skills/`.
